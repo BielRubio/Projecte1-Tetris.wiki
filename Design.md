@@ -1,1 +1,9 @@
-11
+## Game design
+
+Tetris is a video game which does not have any background story included and it’s only objective is to stack tetrominoes (pieces compound by four squares) on top of each other on a ten square long base. These pieces can form up to a total of seven different forms and can be rotated with an angle of ninety degrees by the player.
+
+After stacking enough pieces the player can reach the top of the screen which triggers the game over. In order to avoid that, the player must fill an entire row (The ten squares that it contains) to make it disappear and so that the pieces above it fall down.
+
+In terms of difficulty, the game constantly has the same difficulty, which is to be able to stack the pieces in a way they never reach the top. The thing is, after some time has passed, the game starts giving you less time to place the pieces in order to make the game more challenging. Also, though the game may be seen as infinite, it is not. This is because it has been proved that eventually with the pieces shaped like an ‘S’ or a ‘Z’ that the player places, there will result holes that will not be removable by the player and thus making the player lose.
+
+The game’s controls are really simple, it only uses five different buttons. Two of them are used to rotate the pieces, one to rotate it clockwise and another one to rotate it in the other direction. The third button is used to make the pieces fall faster in case the player already has decided he wants the piece there and the last two are used to move the pieces either to the left or to the right.
