@@ -1,4 +1,4 @@
-# Olvidona Studios Projecte1-Tetris wiki!
+````# Olvidona Studios Projecte1-Tetris wiki!
 
 ## Game Title
 
@@ -8,7 +8,7 @@ _Tetris Game Logo_
 
 ## Game Description
 
-Tetris is a puzzle video game created by the Russian scientist Alexey Pajitnov in 1984, a year later in 1985 the game was ported to IBM Pc and then a year later thanks to Atari it reached all of Europe and the United States for PC. It is a video game that has transcended the time barrier and even today versions of it continue to be released.
+Tetris is a puzzle video game created by the Russian scientist Alexey Pajitnov in 1984, a year later in 1985 the game was ported to IBM PC and then a year later thanks to [Atari](https://www.atari.com/) it reached all of Europe and the United States for PC. It is a video game that has transcended the time barrier and even today versions of it continue to be released.
 
 Pajitnov's intention was to recreate a game similar to Pentominoes on a computer: a puzzle for one or more players in which the objective is to fit geometric pieces, made up of five squares, into a wooden box.
 
