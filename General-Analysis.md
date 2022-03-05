@@ -5,5 +5,4 @@ Tetris is a puzzle and strategy video game with genres that are closely related 
 
 ![tetrisnes](https://i.ytimg.com/vi/-FAzHyXZPm0/hqdefault.jpg)
 
-__
-Gameplay Screenshot from Tetris NES
+_Gameplay Screenshot from Tetris NES_
