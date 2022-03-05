@@ -1,4 +1,4 @@
-````# Olvidona Studios Projecte1-Tetris wiki!
+# Olvidona Studios Projecte1-Tetris wiki!
 
 ## Game Title
 
