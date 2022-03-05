@@ -44,8 +44,6 @@ Maksym Polupan
 * Code
 * Github: [Maksym203](https://github.com/Maksym203)
 
-
-
 ## Index
 * [[General Analysis]]
 * [[Design]]
