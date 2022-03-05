@@ -14,9 +14,9 @@ Pajitnov's intention was to recreate a game similar to Pentominoes on a computer
 
 The goal is to make pieces fall and fill in gaps to make lines. Once created, they disappear, and we are interested in doing it four by four instead of one by one for the points that are involved in it.
 
-![tetris](https://i.blogs.es/4d8e6d/tetris_os/450_1000.jpg) ![tetriss](https://www.nintenderos.com/wp-content/uploads/2019/02/Tetris.jpg)
+![tetris](https://i.blogs.es/4d8e6d/tetris_os/450_1000.jpg) ![tetriss](https://www.gamingscan.com/wp-content/uploads/2020/07/Tetris-99-450x253.jpg)
 
 
-
+## Index
 Go to Page2 on this link: [[Pagina 2]]
 
