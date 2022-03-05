@@ -41,7 +41,7 @@ Nacho Moreno
 Maksym Polupan
 
 * Code
-* Github: 
+* Github: [Maksym203](https://github.com/Maksym203)
 
 
 
