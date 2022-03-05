@@ -38,7 +38,7 @@ Sergi Rubio
 Nacho Moreno
 
 * Management/Q&A
-* Github: 
+* Github: [NachoMoren](https://github.com/NachoMoren)
 
 Maksym Polupan
 
