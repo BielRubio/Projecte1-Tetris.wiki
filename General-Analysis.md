@@ -38,5 +38,19 @@ _IBM Motherboard_
 
 **Storage**: It had a fixed capacity is a 20Mb hard drive for the year in which it had a large amount of storage.
 
-*History
+# History
+
+Tetris is a videogame created by Alexey Pajitnov for fun since he did not seek any benefit from his creation. It is directly inspired by a puzzle game called "Pentominoes". Pajitnov imagined the shapes falling from above into a glass, with players controlling the shapes and guiding them into place. Pajitnov adapted the shapes to four squares each and programmed the game in his spare time, dubbing it "Tetris." The name combined the Latin word "tetra" the numerical prefix "four," for the four squares of each puzzle piece and "tennis," Pajitnov's favorite game.
+
+Pajitnov made copies of his game on floppy disks and distributed them among his friends, they played every time they could and made copies of Tetris and distributed them to more people until it became a success in Moscow, the big jump was when Pajitnov sent him a copy to a friend from Hungary and he exhibited it in the exhibition of the Hungarian Institute of Technology, where it came to the attention of Robert Stein, owner of Andromeda Software Ltd., who was visiting the exhibit from the United Kingdom.
+
+"Tetris" intrigued Stein. He tracked down Pajitnov in Moscow, but ultimately the game's fate lay in the hands of a new Soviet agency, Elektronorgtechnica (Elorg), created to oversee foreign distribution of Soviet-made software.
+
+Elorg licensed the game to Stein, who then licensed it to distributors in the U.S. and the U.K. The New York Times reported in 1988. According to the Times, "Tetris" was the first software created in the Soviet Union to be sold in America.
+
+Elorg licensed the game to Stein, who then licensed it to distributors in the U.S. and the U.K. The New York Times reported in 1988. According to the Times, "Tetris" was the first software created in the Soviet Union to be sold in America.
+
+From this moment it was the beginning of a long life for Tetris and one full of fights to obtain the license of this great success passing through Atari, Nintendo and later with the creation by Patjinov of The Tetris Company he managed to return with his creator to which this license still belongs.
+
+Tetris has had a presence since 1985 with the IBM PCs until today with the computers and consoles that we can find on the market there have been many versions of Tetris such as Tetris 99 currently available on Nintendo Switch
 
