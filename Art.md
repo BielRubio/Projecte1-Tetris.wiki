@@ -10,9 +10,9 @@ The game is set in Russia as we can tell from the title screen or the diferent p
 
 
 
-### Tiles
+### [Tiles](https://github.com/BielRubio/Projecte1-Tetris/tree/main/Sprites/Tiles)
 
-https://github.com/BielRubio/Projecte1-Tetris/tree/main/Sprites/Tiles
+
 
 ### Animations
 
