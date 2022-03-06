@@ -19,3 +19,25 @@ Dr Mario is a crossover between Mario and Tetris and is basically the same game 
 ![drmario](https://i.ytimg.com/vi/IHXdtKEHDNU/hqdefault.jpg)
 
 _Gameplay screenshot from Dr Mario_
+
+# Technical Profile
+
+The profile will focus on the principles of Tetris, that is, on the IBM PCs 5170 Personal Computer, which is where it was originally distributed and shown to the world at its launch.
+
+**Memory**: The system board has four banks of memory sockets, each supporting 9 128K-by-1-bit modules for a total memory size of 512K, with parity checking.
+
+![memory](https://thumbs.worthpoint.com/zoom/images2/1/1215/24/vintage-ibm-pc-xt-computers-384k-bit_1_af8c9c0a50b2c86375504ca43a62a57c.jpg)
+
+_IBM Memory_
+
+**CPU**: The Intel 80286 microprocessor has a 24-bit address, 16-bit memory interface1.
+
+![motherboard](https://upload.wikimedia.org/wikipedia/commons/thumb/0/07/IBM_PC_AT_5170_System_Board.JPG/640px-IBM_PC_AT_5170_System_Board.JPG)
+
+_IBM Motherboard_
+
+**Storage**: It had a fixed capacity is a 20Mb hard drive for the year in which it had a large amount of storage.
+
+
+
+
