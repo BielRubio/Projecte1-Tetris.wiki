@@ -2,6 +2,8 @@
 
 ![olvidonalogo](https://github.com/BielRubio/Projecte1-Tetris/blob/main/Olvidona_Studios_logo.png)
 
+_Olvidona Studios oficial logo_
+
 ## Game Title
 
 ![Logo](https://upload.wikimedia.org/wikipedia/en/b/b0/The_Tetris_Company_logo.png)
