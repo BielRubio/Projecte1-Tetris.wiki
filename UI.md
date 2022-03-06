@@ -1,5 +1,3 @@
-
-https://user-images.githubusercontent.com/79315360/156933001-d9ac57bd-0c70-400d-ba5e-7da320184df2.PNG
 ## Start and Main Menu
 When the player enters the game, the first screen they see is the Tetris logo and an animation of fireworks exploding above a castle with an Russian architecture .Clicking on the next image will redirect you to the principal menu of the game.
 
