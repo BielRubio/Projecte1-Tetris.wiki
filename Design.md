@@ -10,4 +10,6 @@ To make the game, there first has to be defined three important objects, the gro
 
 Another important aspect would be making the pieces. Making them spawn as objects that can be moved wouldn't be a challenge, but when a row is removed, some pieces may be cut in half and create new ones that contain less than four squares.
 
+https://th.bing.com/th/id/OIP.oLG2NzRg6Gj4GDDA_9W7IgHaFj?pid=ImgDet&rs=1
+
 The game’s controls are really simple, it only uses five different buttons. Two of them are used to rotate the pieces, one to rotate it clockwise and another one to rotate it in the other direction. The third button is used to make the pieces fall faster in case the player already has already decided where he wants the piece to be. The last two are used to move the pieces either to the left or to the right.
