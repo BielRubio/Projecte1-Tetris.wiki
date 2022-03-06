@@ -44,6 +44,10 @@ Tetris is a videogame created by Alexey Pajitnov for fun since he did not seek a
 
 Pajitnov made copies of his game on floppy disks and distributed them among his friends, they played every time they could and made copies of Tetris and distributed them to more people until it became a success in Moscow, the big jump was when Pajitnov sent him a copy to a friend from Hungary and he exhibited it in the exhibition of the Hungarian Institute of Technology, where it came to the attention of Robert Stein, owner of Andromeda Software Ltd., who was visiting the exhibit from the United Kingdom.
 
+![tetrishistory](https://i.guim.co.uk/img/static/sys-images/Guardian/Pix/pictures/2015/11/18/1447847422193/a64ec279-00b6-4dd5-902c-08c73e5f45af-1020x612.jpeg?width=300&quality=85&auto=format&fit=max&s=bb95ef28b660f0f38864b1a3aff89fb5)
+
+_Pajitnov with an instruction book about Tetris_
+
 "Tetris" intrigued Stein. He tracked down Pajitnov in Moscow, but ultimately the game's fate lay in the hands of a new Soviet agency, Elektronorgtechnica (Elorg), created to oversee foreign distribution of Soviet-made software.
 
 Elorg licensed the game to Stein, who then licensed it to distributors in the U.S. and the U.K. The New York Times reported in 1988. According to the Times, "Tetris" was the first software created in the Soviet Union to be sold in America.
@@ -51,6 +55,10 @@ Elorg licensed the game to Stein, who then licensed it to distributors in the U.
 Elorg licensed the game to Stein, who then licensed it to distributors in the U.S. and the U.K. The New York Times reported in 1988. According to the Times, "Tetris" was the first software created in the Soviet Union to be sold in America.
 
 From this moment it was the beginning of a long life for Tetris and one full of fights to obtain the license of this great success passing through Atari, Nintendo and later with the creation by Patjinov of The Tetris Company he managed to return with his creator to which this license still belongs.
+
+![nintendotetris](https://www.extremetech.com/wp-content/uploads/2014/06/tetris-game-boy-640x353.jpg)
+
+_First version of Tetris distributed by Nintendo_
 
 Tetris has had a presence since 1985 with the IBM PCs until today with the computers and consoles that we can find on the market there have been many versions of Tetris such as Tetris 99 currently available on Nintendo Switch
 
