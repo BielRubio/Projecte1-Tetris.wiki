@@ -12,4 +12,6 @@ Another important aspect would be making the pieces. Making them spawn as object
 
 ![Example](https://th.bing.com/th/id/OIP.oLG2NzRg6Gj4GDDA_9W7IgHaFj?pid=ImgDet&rs=1)
 
+_Gameplay screenshot from Tetris NES which shows some pieces composed bye three or less squares_
+
 The game’s controls are really simple, it only uses five different buttons. Two of them are used to rotate the pieces, one to rotate it clockwise and another one to rotate it in the other direction. The third button is used to make the pieces fall faster in case the player already has already decided where he wants the piece to be. The last two are used to move the pieces either to the left or to the right.
