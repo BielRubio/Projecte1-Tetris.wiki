@@ -5,3 +5,5 @@ Therefore, the main target of the game was mature people who were looking for a 
 The game is set in Russia as we can tell from the title screen or the diferent posters and flyers, but despite that, the art in the actual game is pretty simple and each element is easy to tell apart from, especially each different type of piece.
 
 ## Sprites
+
+
