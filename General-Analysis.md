@@ -52,8 +52,6 @@ _Pajitnov with an instruction book about Tetris_
 
 Elorg licensed the game to Stein, who then licensed it to distributors in the U.S. and the U.K. The New York Times reported in 1988. According to the Times, "Tetris" was the first software created in the Soviet Union to be sold in America.
 
-Elorg licensed the game to Stein, who then licensed it to distributors in the U.S. and the U.K. The New York Times reported in 1988. According to the Times, "Tetris" was the first software created in the Soviet Union to be sold in America.
-
 From this moment it was the beginning of a long life for Tetris and one full of fights to obtain the license of this great success passing through Atari, Nintendo and later with the creation by Patjinov of The Tetris Company he managed to return with his creator to which this license still belongs.
 
 ![nintendotetris](https://www.extremetech.com/wp-content/uploads/2014/06/tetris-game-boy-640x353.jpg)
