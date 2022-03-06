@@ -8,7 +8,7 @@ _Gameplay Screenshot from Tetris NES_
 # Similar Games
 Tetris is a game that we could consider unique since games similar to it were born from the inspiration of Tetris and are very similar to some that are practically identical to it.
 
-One of these games is [Columns](https://www.retrogames.cz/play_382-Genesis.php)olumns, as its name suggests, you must make columns with the pieces that are the same to remove them from the screen and earn points, as long as they are three of the same. This game can be played both in one player and with other players up to a maximum of two.
+One of these games is [Columns](https://www.retrogames.cz/play_382-Genesis.php), as its name suggests, you must make columns with the pieces that are the same to remove them from the screen and earn points, as long as they are three of the same. This game can be played both in one player and with other players up to a maximum of two.
 
 ![columns](https://static.tvtropes.org/pmwiki/pub/images/columns_world_v1_1.png)
 
@@ -38,6 +38,5 @@ _IBM Motherboard_
 
 **Storage**: It had a fixed capacity is a 20Mb hard drive for the year in which it had a large amount of storage.
 
-
-
+*History
 
