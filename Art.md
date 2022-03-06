@@ -4,7 +4,7 @@ This verion of Tetris was presented as an unique challenge from the Soviet Union
 Therefore, the main target of the game was mature people who were looking for a new experience. Thats why the art style of the game as well as the carcass decoration of the arcade machine were so unique and so diferent from other games.
 The game is set in Russia as we can tell from the title screen or the diferent posters and flyers, but despite that, the art in the actual game is pretty simple and each element is easy to tell apart from, especially each different type of piece.
 
-!()
+![arcade_machine](https://stopxwhispering.files.wordpress.com/2015/04/atari-tetris-arcade-1988.jpg)
 
 ## Sprites
 
