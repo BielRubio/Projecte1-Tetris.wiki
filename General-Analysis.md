@@ -26,7 +26,7 @@ The profile will focus on the principles of Tetris, that is, on the IBM PCs 5170
 
 **Memory**: The system board has four banks of memory sockets, each supporting 9 128K-by-1-bit modules for a total memory size of 512K, with parity checking.
 
-![memory](https://retrocmp.de/ibm/5170/5170-t3_02.jpg)
+![memory](https://habrastorage.org/webt/-f/6y/jt/-f6yjtvtcidlphpa9l-dsomzvx4.jpeg)
 
 _IBM Memory_
 
