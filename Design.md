@@ -6,4 +6,6 @@ After stacking enough pieces the player can reach the top of the screen which tr
 
 In terms of difficulty, the game constantly has the same difficulty, which is to be able to stack the pieces in a way they never reach the top. The thing is, after some time has passed, the game starts giving you less time to place the pieces in order to make the game more challenging. Also, though the game may be seen as infinite, it is not. This is because it has been proved that eventually with the pieces shaped like an ‘S’ or a ‘Z’ that the player places, there will result holes that will not be removable by the player and thus making the player lose.
 
+To make the game, there first have to be defined three important objects, the ground and both walls so that they set a limit for the pieces.
+
 The game’s controls are really simple, it only uses five different buttons. Two of them are used to rotate the pieces, one to rotate it clockwise and another one to rotate it in the other direction. The third button is used to make the pieces fall faster in case the player already has already decided where he wants the piece to be. The last two are used to move the pieces either to the left or to the right.
