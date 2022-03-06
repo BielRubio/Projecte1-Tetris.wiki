@@ -16,6 +16,8 @@ The game is set in Russia as we can tell from the title screen or the diferent p
 
 ## Level Art
 
+As you make your way up each level the background of the game changes color, but the tile blocks doesn't change at all.
+
 
 
 
