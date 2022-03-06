@@ -6,6 +6,8 @@ The game is set in Russia as we can tell from the title screen or the diferent p
 
 ![arcade_machine](https://stopxwhispering.files.wordpress.com/2015/04/atari-tetris-arcade-1988.jpg)
 
+![poster](https://static.wikia.nocookie.net/tetris/images/c/c4/Tetris_%28Atari%29.jpeg/revision/latest?cb=20190316230257&path-prefix=es)
+
 ## Sprites
 
 ### [Backgrounds](https://github.com/BielRubio/Projecte1-Tetris/tree/main/Sprites/backgrounds)
