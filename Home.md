@@ -1,6 +1,6 @@
 # Olvidona Studios Projecte1-Tetris wiki!
 
-![olvidonalogo](Projecte1-Tetris/Resources/Olvidona_Studios_Logo.png)
+![olvidonalogo](https://github.com/BielRubio/main/master/Projecte1-Tetris/Resources/Olvidona_Studios_Logo.png)
 
 
 ## Game Title
