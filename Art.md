@@ -22,9 +22,9 @@ The game is set in Russia as we can tell from the title screen or the diferent p
 
 As you make your way up each level the background of the game changes color, but the tile blocks doesn't change at all.
 
-![bg1](https://github.com/BielRubio/Projecte1-Tetris/blob/main/Arcade%20Longplay%20%5B899%5D%20Tetris%202-52%20screenshot.png)
+![bg1](https://github.com/BielRubio/Projecte1-Tetris/blob/main/ResourcesWiki/Arcade%20Longplay%20%5B899%5D%20Tetris%202-52%20screenshot.png)
 
-![bg1](https://github.com/BielRubio/Projecte1-Tetris/blob/main/Arcade%20Longplay%20%5B899%5D%20Tetris%205-39%20screenshot.png)
+![bg1](https://github.com/BielRubio/Projecte1-Tetris/blob/main/ResourcesWiki/Arcade%20Longplay%20%5B899%5D%20Tetris%205-39%20screenshot.png)
 
 
 
